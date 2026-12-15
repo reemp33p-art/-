@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#f9d2df">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحدي العيد مع نونا</title>
+<meta name="claude:search" content="تحدي العيد: متتبع تفاعلي شامل للعناية بالشعر والبشرة والجسم والأظافر والتغذية والرياضة يومًا بيوم حتى ٢٩ رمضان، مع قسم لتخطيط جلسات الليزر المنزلي وخطواتها قبل وبعد، وأيام الراحة وزيت تقليل النمو. تضغطين على اليوم وتصحّحين المهام وتكتبين ملاحظاتك وتعدّلين الروتين الأسبوعي. بألوان وردي وأبيض هادئة مع نسبة إنجاز وسلسلة أيام وأوسمة تحفيزية. يشبه مخطط العادات أو تقويم الروتين اليومي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#fffafc;--card:#ffffff;--band:#f9d2df;
+--soft:#fdeef3;--line:#f3cfdb;--ink:#3d1a2a;
+--mute:#8c5f71;--acc:#d23f77;--acc2:#f48fb1;--on:#fff}
+
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri",Tajawal,serif;margin:0;line-height:1.15}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+
+header{background:var(--band);position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center;padding-top:36px;padding-bottom:40px;position:relative}
+.petals{position:absolute;inset:0;pointer-events:none;opacity:.55}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700;display:flex;gap:12px;align-items:center}
+h1 svg{width:.9em;height:.9em;flex:none;color:var(--acc)}
+.sub{margin:10px 0 18px;color:var(--mute);font-size:17px}
+.quote{background:var(--card);border-radius:20px;padding:16px 20px;font-family:"El Messiri",serif;font-size:20px;line-height:1.5;box-shadow:0 6px 20px -12px #d23f7766}
+.quote small{display:block;font-family:Tajawal,sans-serif;font-size:13px;color:var(--mute);margin-bottom:4px}
+.goal{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+.goal label{font-size:14px;color:var(--mute)}
+.goal input{background:rgba(255,255,255,.7);border:1.5px dashed var(--acc2);border-radius:14px;padding:11px 14px;font-size:16px}
+.ringbox{display:flex;flex-direction:column;align-items:center;gap:18px}
+.ring{position:relative;width:min(210px,52vw);aspect-ratio:1}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:13}
+.ring .bgc{stroke:rgba(255,255,255,.75)}
+.ring .fg{stroke:var(--acc);stroke-linecap:round;transition:stroke-dashoffset .6s}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring b{font:700 44px/1 "El Messiri",serif}
+.ring span{font-size:14px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.stats div{background:var(--card);border-radius:16px;padding:10px 6px;text-align:center}
+.stats b{display:block;font:700 28px/1.1 "El Messiri",serif;color:var(--acc)}
+.stats span{font-size:13px;color:var(--mute)}
+
+.badges{display:flex;flex-wrap:wrap;gap:10px;padding-top:18px;padding-bottom:4px}
+.bdg{display:flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:99px;background:var(--soft);color:var(--mute);font-size:14px;border:1px solid var(--line)}
+.bdg svg{width:22px;height:22px;flex:none;opacity:.35}
+.bdg.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.bdg.on svg{opacity:1}
+
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:16px;padding-bottom:16px}
+.btn{min-height:44px;padding:8px 18px;border-radius:99px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);font-weight:700}
+.btn.pri{background:var(--acc);color:var(--on)}
+.sync{font-size:13px;color:var(--mute);margin-right:auto}
+
+main.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:start;padding-bottom:60px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px}
+.month{margin-bottom:20px}
+.month h3{font-size:20px;margin-bottom:10px;color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{text-align:center;font-size:13px;color:var(--mute);padding-bottom:2px}
+.cell{position:relative;aspect-ratio:1/1.05;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2px;overflow:hidden;transition:transform .15s}
+.cell:hover{transform:translateY(-2px)}
+.cell b{font:700 18px/1 "El Messiri",serif}
+.cell small{font-size:11px;color:var(--mute);line-height:1.2}
+.cell i{position:absolute;left:0;right:0;bottom:0;height:calc(var(--p)*100%);background:rgba(244,143,177,.35);z-index:0}
+.cell b,.cell small{position:relative;z-index:1}
+.cell.fut{background:var(--card)}
+.cell.today{border-color:var(--acc);border-width:2.5px}
+.cell.sel{box-shadow:0 0 0 3px var(--bg),0 0 0 5.5px var(--acc)}
+.cell.full{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.cell.full small{color:var(--on);opacity:.85}
+.cell.full i{display:none}
+.cell .ck{position:absolute;top:3px;right:4px;width:14px;height:14px;z-index:1}
+.cell.ram:not(.full){background-image:radial-gradient(circle at 85% 15%,rgba(210,63,119,.3) 0 3px,transparent 4px)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-left:6px;vertical-align:-1px;background:var(--c)}
+
+.dhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.dhead h2{font-size:clamp(24px,3.4vw,32px)}
+.dhead p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.allbtn{display:flex;align-items:center;gap:8px}
+.allbtn svg{width:18px;height:18px}
+.bar{height:12px;border-radius:99px;background:var(--soft);margin:18px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc2),var(--acc));border-radius:99px;transition:width .5s}
+.cheer{margin:0 0 16px;color:var(--acc);font-weight:700}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cat{background:var(--soft);border-radius:18px;padding:14px}
+.cat h3{display:flex;align-items:center;gap:8px;font-size:20px;margin-bottom:8px}
+.cat h3 svg{width:28px;height:28px;flex:none;color:var(--acc)}
+.cat h3 em{margin-right:auto;font:500 14px Tajawal,sans-serif;color:var(--mute);background:var(--card);border-radius:99px;padding:2px 10px}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{display:flex;align-items:center;gap:4px}
+.empty{color:var(--mute);font-size:14px;padding:8px 2px}
+.tk{display:flex;align-items:center;gap:10px;flex:1;min-height:44px;cursor:pointer;padding:4px 2px}
+.tk input{position:absolute;opacity:0;width:1px;height:1px}
+.bx{width:24px;height:24px;flex:none;border-radius:8px;border:2px solid var(--acc2);background:var(--card);display:grid;place-items:center;transition:background .2s}
+.bx svg{width:15px;height:15px;opacity:0;color:var(--on)}
+.tk input:checked+.bx{background:var(--acc);border-color:var(--acc)}
+.tk input:checked+.bx svg{opacity:1}
+.tk input:checked~.tt{text-decoration:line-through;text-decoration-color:var(--acc2);color:var(--mute)}
+.tk input:focus-visible+.bx{outline:3px solid var(--acc);outline-offset:2px}
+.del{width:36px;height:36px;border:0;border-radius:10px;background:transparent;color:var(--mute);font-size:20px;flex:none}
+.del:hover{background:var(--card);color:var(--acc)}
+.add{display:flex;gap:6px;margin-top:6px}
+.add input{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;font-size:16px;min-height:44px}
+.add button{width:44px;border-radius:12px;border:0;background:var(--acc2);color:var(--on);font-size:22px;font-weight:700}
+.note{margin-top:16px}
+.note label,.moodl{display:block;font-family:"El Messiri",serif;font-size:19px;font-weight:600;margin-bottom:6px}
+.note textarea{width:100%;min-height:110px;resize:vertical;border:1.5px solid var(--line);border-radius:16px;background:var(--soft);padding:12px 14px;font-size:16px;line-height:1.7}
+.mood{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.moodl{margin:0 0 0 8px}
+.mood button{width:44px;height:44px;border:0;background:transparent;padding:6px}
+.mood svg{width:100%;height:100%;color:var(--line);transition:color .2s,transform .2s}
+.mood button.on svg{color:var(--acc)}
+.mood button:hover svg{transform:scale(1.12)}
+.sample{font-size:13px;color:var(--mute);margin:14px 0 0}
+
+.ov{position:fixed;inset:0;background:#2a0f1b80;display:none;align-items:flex-start;justify-content:center;z-index:20;padding:16px;overflow-y:auto}
+.ov.open{display:flex}
+.modal{background:var(--card);border-radius:24px;width:min(720px,100%);padding:22px;margin-top:20px;margin-bottom:20px}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.mhead h2{font-size:28px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.tabs button{flex:none;min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--soft);scroll-snap-align:start}
+.tabs button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.hint{font-size:14px;color:var(--mute);margin:6px 0 12px}
+.ecat{margin-bottom:14px}
+.ecat h3{display:flex;align-items:center;gap:8px;font-size:19px;margin-bottom:6px}
+.ecat h3 svg{width:24px;height:24px;color:var(--acc)}
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row input,.set input{flex:1;border:1px solid var(--line);background:var(--soft);border-radius:12px;padding:8px 12px;font-size:16px;min-height:44px}
+.addrow{border:1.5px dashed var(--acc2);background:transparent;color:var(--acc);border-radius:12px;min-height:40px;padding:4px 14px;font-weight:700}
+.set{border-top:1px solid var(--line);margin-top:18px;padding-top:16px;display:grid;gap:12px}
+.set label{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.danger{border-color:#c0394f;color:#c0394f}
+
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,30px);background:var(--acc);color:var(--on);padding:12px 22px;border-radius:99px;font-weight:700;opacity:0;transition:.35s;z-index:30;pointer-events:none;box-shadow:0 10px 30px -10px #d23f77;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.heart{position:fixed;z-index:31;pointer-events:none;width:22px;height:22px;color:var(--acc);animation:fly 1.2s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),-140px) scale(.4) rotate(var(--r));opacity:0}}
+.cell .lz{position:absolute;top:3px;left:4px;width:13px;height:13px;z-index:1;color:var(--acc)}
+.cell.full .lz{color:var(--on)}
+.cell .lz.su{width:8px;height:8px;border-radius:50%;background:var(--acc);top:5px;left:6px}
+.cell.full .lz.su{background:var(--on)}
+#laser{padding-bottom:30px}
+.lzp h2{font-size:clamp(26px,3.6vw,36px);display:flex;align-items:center;gap:10px}
+.lzp h2 svg{width:34px;height:34px;color:var(--acc)}
+.lzsub{color:var(--mute);margin:6px 0 16px}
+.lznext{background:var(--band);border-radius:20px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:16px}
+.lznext b{font:700 clamp(30px,4vw,42px)/1 "El Messiri",serif;color:var(--acc)}
+.lznext span{color:var(--ink)}
+.lzgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:start}
+.lzf{background:var(--soft);border-radius:18px;padding:16px;display:grid;gap:12px}
+.lzf label,.lzs label{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.lzf input[type=date],.lzf input:not([type]),.lzs input[type=number],.lzf input[type=number]{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;font-size:16px;min-height:44px}
+.lzf input:not([type]){flex:1}
+input[type=number]{width:80px}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:700}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.lzs{font-size:15px;color:var(--mute);display:grid;gap:8px;margin-top:4px}
+.lzs input[type=checkbox],.lzf input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tl li{display:flex;align-items:center;gap:12px;background:var(--soft);border-radius:16px;padding:10px 12px;border-right:5px solid var(--acc2)}
+.tl li.lsr{border-right-color:var(--acc)}
+.tl li.past{opacity:.6}
+.tl .go{flex:1;text-align:start;background:none;border:0;padding:2px;display:grid;gap:2px;min-height:44px}
+.tl .go b{font:600 17px "El Messiri",serif}
+.tl .go small{color:var(--mute);font-size:13px}
+.tl .st{font-size:13px;font-weight:700;color:var(--acc);white-space:nowrap}
+.tl .empty{border:0;color:var(--mute);background:none}
+@media(max-width:800px){.lzgrid{grid-template-columns:minmax(0,1fr)}}
+.lzh{font-size:22px;margin:26px 0 4px}
+.steps{list-style:none;margin:10px 0 0;padding:0;position:relative;display:grid;gap:10px}
+.steps li{position:relative;background:var(--soft);border-radius:16px;padding:12px 14px;margin-right:26px}
+.steps li::before{content:"";position:absolute;right:-21px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 4px var(--bg)}
+.steps li::after{content:"";position:absolute;right:-16px;top:30px;bottom:-22px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps li.main{background:var(--band)}
+.steps li.main::before{background:var(--acc)}
+.steps b{display:block;font:600 17px "El Messiri",serif;color:var(--acc);margin-bottom:6px}
+.steps p{margin:0}
+.steps .row input{background:var(--card)}
+.lzs select{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 10px;font-size:16px;min-height:44px}
+.lzs{margin-top:14px}
+.pre{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--mute)}
+.pre button{min-height:36px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);padding:4px 12px;font-size:14px}
+.facts{margin-top:24px;background:var(--soft);border-radius:20px;padding:4px 20px 16px}
+.facts ul{margin:8px 0;padding-right:20px;display:grid;gap:8px}
+.facts b{color:var(--acc)}
+.src{font-size:13px;color:var(--mute);margin:10px 0 0}
+.src a{color:var(--acc)}
+.pause{display:flex;gap:10px;align-items:flex-start;background:var(--band);border-radius:14px;padding:10px 14px;margin-top:14px;font-weight:500}
+.pause svg{width:22px;height:22px;flex:none;color:var(--acc)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 20px 30px}
+
+@media(max-width:900px){main.wrap{grid-template-columns:minmax(0,1fr)}header .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cats{grid-template-columns:minmax(0,1fr)}.panel{padding:14px;border-radius:20px}.grid{gap:4px}.cell b{font-size:16px}.cell small{font-size:10px}.wrap{padding:0 14px}}
+@media(max-width:600px){header .wrap{padding-top:24px;padding-bottom:26px;gap:18px}.ringbox{flex-direction:row;align-items:center;gap:14px}.ring{width:128px;flex:none}.ring b{font-size:32px}.ring span{font-size:12px}.stats{grid-template-columns:minmax(0,1fr);gap:6px}.stats div{display:flex;align-items:center;justify-content:space-between;padding:6px 12px;text-align:start}.stats b{font-size:22px}.quote{font-size:18px;padding:12px 16px}.sub{font-size:15px;margin:8px 0 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<svg class="petals" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff" opacity=".5"><circle cx="60" cy="60" r="70"/><circle cx="1150" cy="360" r="110"/><circle cx="700" cy="-30" r="80"/></g><g fill="none" stroke="#fff" stroke-width="2" opacity=".7"><path d="M980 60c20-30 60-30 60 0s-40 40-60 70c-20-30-60-40-60-70s40-30 60 0z"/><path d="M420 380c14-20 42-20 42 0s-28 28-42 48c-14-20-42-28-42-48s28-20 42 0z"/></g></svg>
+<div class="wrap">
+ <div>
+  <h1><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 2.5A9.5 9.5 0 1 0 21.5 17 8 8 0 0 1 14.5 2.5z"/><path d="M18 5l.7 1.6 1.6.7-1.6.7L18 9.6l-.7-1.6-1.6-.7 1.6-.7z"/></svg>تحدي العيد مع نونا</h1>
+  <p class="sub">شعر، بشرة، جسم، أظافر، تغذية ورياضة… خطوة كل يوم لين ٢٩ رمضان، وتوصلين العيد وأنتِ متوهّجة.</p>
+  <div class="quote"><small>رسالة اليوم</small><span id="quote">الاستمرار أجمل من الكمال.</span></div>
+  <div class="goal"><label for="goal">هدفي من هالرحلة</label><input id="goal" placeholder="اكتبي هدفك… مثلاً: شعر لامع وبشرة صافية للعيد"></div>
+ </div>
+ <div class="ringbox">
+  <div class="ring"><svg viewBox="0 0 140 140"><circle class="bgc" cx="70" cy="70" r="60"/><circle class="fg" id="ringfg" cx="70" cy="70" r="60" stroke-dasharray="377" stroke-dashoffset="377"/></svg><div><b id="pct">0%</b><span>إنجازك لين اليوم</span></div></div>
+  <div class="stats">
+   <div><b id="st-streak">0</b><span>أيام متتالية</span></div>
+   <div><b id="st-full">0</b><span>أيام مكتملة</span></div>
+   <div><b id="st-left">0</b><span>يوم باقي</span></div>
+  </div>
+ </div>
+</div>
+</header>
+
+<div class="wrap">
+ <div class="badges" id="badges"></div>
+ <div class="tools">
+  <button class="btn pri" id="todayBtn">اليوم</button>
+  <button class="btn" id="editBtn">تعديل الروتين</button>
+  <button class="btn" id="laserBtn">الليزر</button>
+  <span class="sync" id="sync">يتم الحفظ…</span>
+ </div>
+</div>
+
+<main class="wrap">
+ <section class="panel" aria-label="التقويم">
+  <div id="cal"></div>
+  <div class="legend"><span style="--c:var(--acc)">يوم مكتمل</span><span style="--c:#f9c3d5">جزء منه</span><span style="--c:var(--card);outline:1px solid var(--line)">يوم قادم</span><span style="--c:var(--acc);border-radius:50%">حلاوة</span><span><svg style="width:13px;height:13px;color:var(--acc);vertical-align:-2px;margin-left:4px" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4 4M20.5 20.5l4 4M24.5 7.5l-4 4M11.5 20.5l-4 4"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>جلسة ليزر</span></div>
+ </section>
+ <section class="panel" id="day" aria-live="polite"></section>
+</main>
+<section class="wrap" id="laser" aria-labelledby="lzt"><div class="panel lzp">
+ <h2 id="lzt"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4 4M20.5 20.5l4 4M24.5 7.5l-4 4M11.5 20.5l-4 4"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>قسم الليزر المنزلي</h2>
+ <p class="lzsub">احجزي جلستك، وتطلع لك خطواتها مرتبة في جدول كل يوم: التجهيز قبلها، الجلسة، الترطيب بعدها، أيام الراحة، ورجعتك لروتينك.</p>
+ <div class="lznext" id="lznext"></div>
+ <div class="lzgrid">
+  <div>
+   <form class="lzf" id="lzf">
+    <div class="seg" role="group" aria-label="النوع"><button type="button" data-ty="laser" aria-pressed="true">جلسة ليزر</button><button type="button" data-ty="sugar" aria-pressed="false">حلاوة</button></div>
+    <label>التاريخ <input type="date" id="lzd" required></label>
+    <label>المنطقة <input id="lza" maxlength="40" placeholder="مثلاً: الساقين، الإبطين"></label>
+    <label id="lzautoL"><input type="checkbox" id="lzauto" checked> احجزي جلسة الليزر بعدها بـ <input type="number" id="lzgap" min="1" max="90" aria-label="عدد الأيام"> أيام</label>
+    <label><input type="checkbox" id="lzrep"> وكرري الجلسة كل <input type="number" id="lzev" min="3" max="90" aria-label="كل كم يوم"> يوم لين ٢٩ رمضان</label>
+    <div class="pre"><span>اقتراحات التكرار:</span><button type="button" data-ev="7">كل أسبوع</button><button type="button" data-ev="14">كل أسبوعين</button><button type="button" data-ev="30">كل شهر</button></div>
+    <button class="btn pri">أضيفي للخطة</button>
+   </form>
+  </div>
+  <ol class="tl" id="lztl"></ol>
+ </div>
+
+ <h3 class="lzh">خطوات كل جلسة</h3>
+ <p class="lzsub">تقدرين تعدلين كلام أي خطوة، أو تمسحينه عشان تختفي الخطوة، أو تضيفين خطوة جديدة.</p>
+ <ol class="steps" id="lzsteps"></ol>
+ <div class="lzs">
+  <label>أيام الراحة من العناية بعد الجلسة <input type="number" id="lzpause" min="0" max="14" aria-label="أيام الراحة"></label>
+  <label>زيت تقليل النمو لمدة <input type="number" id="lzoil" min="0" max="90" aria-label="أيام الزيت"> أيام، يبدأ
+   <select id="lzostart" aria-label="متى يبدأ الزيت"><option value="resume">بعد أيام الراحة</option><option value="session">من يوم الجلسة</option></select></label>
+  <label><input type="checkbox" id="lzos"> وأستخدمه بعد الحلاوة بعد</label>
+ </div>
+
+ <div class="facts">
+  <h3 class="lzh">معلومات موثقة عن الليزر المنزلي (IPL)</h3>
+  <ul>
+   <li><b>إزالة الشعر قبل الجلسة:</b> براون تنصح بالحلاقة قبل الجلسة بـ 12–24 ساعة. فيليبس تقبل الحلاقة أو الشمع، بس إذا شمّعتي انتظري 24 ساعة قبل الجلسة.</li>
+   <li><b>البشرة وقت الجلسة:</b> لازم تكون نظيفة وناشفة، بدون ديودرنت ولا أي منتجات عليها.</li>
+   <li><b>كم مرة؟</b> براون: كل أسبوع لمدة 4–12 أسبوع، وبعدها صيانة كل شهر أو شهرين. فيليبس: كل أسبوعين، وتبان النتيجة غالباً بعد ثالث جلسة. وبراون تنبّه: لا تستخدمينه كل يوم.</li>
+   <li><b>بعد الجلسة:</b> ابتعدي عن الحرارة (الحمام الحار والساونا) 24 ساعة على الأقل. واحمي المنطقة من الشمس بواقي SPF 50 أو بالتغطية، خصوصاً أول 48 ساعة.</li>
+   <li><b>التقشير:</b> ابتعدي عن المقشرات والأحماض القوية يوم أو يومين بعد الجلسة. أيام الراحة اللي حطيتيها (3 أيام) أطول من كذا، وهذا أحوط.</li>
+   <li><b>قبل أول مرة:</b> جربي على مساحة صغيرة لكل منطقة. وإذا عندك كلف أو تصبغات، أو تاخذين أدوية تحسّس من الضوء، استشيري طبيبة جلدية أول.</li>
+   <li><b>المرجع الأول دايماً:</b> دليل جهازك، لأن كل جهاز له تعليماته.</li>
+  </ul>
+  <p class="src">المصادر:
+   <a href="https://uk.braun.com/en-gb/female-hair-removal/hair-removal-for-women/ipl-safety">براون: سلامة IPL</a> ·
+   <a href="https://uk.braun.com/en-gb/female-hair-removal/hair-removal-for-women/how-to-ipl">براون: طريقة الاستخدام</a> ·
+   <a href="https://www.philips.co.uk/c-e/onboarding-my-ipl/ipl-all-series/lumea-ipl-step-1-prepare-for-treatment">فيليبس: التجهيز للجلسة</a> ·
+   <a href="https://www.philips.co.uk/c-e/womens-beauty-blog/skin-care/ipl-aftercare">فيليبس: العناية بعد الجلسة</a> ·
+   <a href="https://www.ulike.com/blogs/hair-removal/ipl-aftercare-for-the-first-48-hours-what-to-do-and-what-to-skip">Ulike: أول 48 ساعة</a></p>
+ </div>
+</div></section>
+<footer>كل صحّة تحطينها تنحفظ تلقائياً على جهازك 💗<br>لا تمسحين بيانات المتصفح عشان ما تروح صحّاتك</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="modal">
+  <div class="mhead"><h2 id="mt">تعديل الروتين</h2><button class="btn" id="closeEd">تم</button></div>
+  <div class="tabs" id="tabs"></div>
+  <p class="hint" id="hint"></p>
+  <div id="ebody"></div>
+  <div class="set">
+   <label>تاريخ بداية الرحلة <input type="date" id="startIn"></label>
+   <div><button class="btn danger" id="resetBtn">مسح كل الصحّات والملاحظات</button></div>
+  </div>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
+{
+  let hij2 = function(d) {
+    if (!HF) return null;
+    const p = {};
+    for (const x of HF.formatToParts(d)) p[x.type] = parseInt(x.value, 10);
+    return p.year > 1300 && p.year < 1700 ? { y: p.year, m: p.month, d: p.day } : null;
+  }, defRoutine2 = function() {
+    const T = (id, t) => ({ id, t });
+    return {
+      ver: 2,
+      daily: {
+        hair: [T("h1", "\u062A\u0648\u0646\u0643 \u0644\u0644\u0634\u0639\u0631 \u0635\u0628\u0627\u062D\u0627\u064B"), T("h2", "\u062A\u0648\u0646\u0643 \u0644\u0644\u0634\u0639\u0631 \u0645\u0633\u0627\u0621\u064B"), T("h3", "\u0645\u0633\u0627\u062C \u0644\u0644\u0641\u0631\u0648\u0629 5 \u062F\u0642\u0627\u0626\u0642"), T("h4", "\u062A\u0631\u0637\u064A\u0628 \u0627\u0644\u0634\u0639\u0631 \u062D\u0633\u0628 \u0627\u062D\u062A\u064A\u0627\u062C\u0647"), T("h5", "\u062A\u0633\u0631\u064A\u062D \u0627\u0644\u0634\u0639\u0631 \u0648\u0639\u0645\u0644 \u0636\u0641\u064A\u0631\u0629")],
+        skin: [T("s1", "\u0635\u0628\u0627\u062D\u0627\u064B \xB7 \u063A\u0633\u0648\u0644 \u0627\u0644\u0628\u0634\u0631\u0629"), T("s2", "\u0635\u0628\u0627\u062D\u0627\u064B \xB7 \u062A\u0631\u0637\u064A\u0628 \u0627\u0644\u0628\u0634\u0631\u0629"), T("s3", "\u0635\u0628\u0627\u062D\u0627\u064B \xB7 \u0648\u0627\u0642\u064A \u0627\u0644\u0634\u0645\u0633"), T("s4", "\u0645\u0633\u0627\u0621\u064B \xB7 \u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u0628\u0634\u0631\u0629"), T("s5", "\u0645\u0633\u0627\u0621\u064B \xB7 \u062A\u0648\u0646\u0631 \u0645\u0646\u0627\u0633\u0628 \u0644\u0628\u0634\u0631\u062A\u064A"), T("s6", "\u0645\u0633\u0627\u0621\u064B \xB7 \u062A\u0631\u0637\u064A\u0628 \u0627\u0644\u0628\u0634\u0631\u0629"), T("s7", "\u0645\u0633\u0627\u0621\u064B \xB7 \u0627\u0644\u0639\u0646\u0627\u064A\u0629 \u0628\u0627\u0644\u0647\u0627\u0644\u0627\u062A")],
+        body: [T("b1", "\u0627\u0644\u0627\u0633\u062A\u062D\u0645\u0627\u0645 \u0648\u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u062C\u0633\u0645"), T("b2", "\u062A\u0631\u0637\u064A\u0628 \u0627\u0644\u062C\u0633\u0645 \u0628\u0639\u062F \u0627\u0644\u0627\u0633\u062A\u062D\u0645\u0627\u0645"), T("b3", "\u0627\u0644\u0627\u0647\u062A\u0645\u0627\u0645 \u0628\u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u062C\u0627\u0641\u0629")],
+        nails: [T("n1", "\u0632\u064A\u062A \u0627\u0644\u062C\u0644\u062F \u062D\u0648\u0644 \u0627\u0644\u0623\u0638\u0627\u0641\u0631")],
+        food: [T("f1", "\u0634\u0631\u0628 \u0627\u0644\u0645\u0627\u0621 (8 \u0623\u0643\u0648\u0627\u0628)"), T("f2", "\u062E\u0636\u0627\u0631 \u0648\u0641\u0648\u0627\u0643\u0647"), T("f3", "\u0628\u0631\u0648\u062A\u064A\u0646"), T("f4", "\u0641\u064A\u062A\u0627\u0645\u064A\u0646\u0627\u062A \u0648\u0645\u0639\u0627\u062F\u0646"), T("f5", "\u062A\u0646\u0648\u064A\u0639 \u0645\u0635\u0627\u062F\u0631 \u0627\u0644\u063A\u0630\u0627\u0621")],
+        sport: [T("e1", "\u0645\u0634\u064A 30 \u062F\u0642\u064A\u0642\u0629"), T("e2", "\u062A\u0645\u0627\u0631\u064A\u0646 \u062A\u0645\u062F\u062F 10 \u062F\u0642\u0627\u0626\u0642")]
+      },
+      w6: { hair: [T("h6", "\u0645\u0633\u0627\u062C \u0644\u0644\u0641\u0631\u0648\u0629 + \u0632\u064A\u062A \u0644\u0643\u0627\u0645\u0644 \u0627\u0644\u0634\u0639\u0631")], body: [T("b4", "\u0645\u0627\u0633\u0643 \u0644\u0644\u062C\u0633\u0645 (\u0643\u0631\u0643\u0645 \u0648\u0642\u0647\u0648\u0629 / \u0633\u062F\u0631 / \u0646\u064A\u0644\u0629 / \u0637\u064A\u0646 / \u0645\u0634\u0627\u0637)")], sport: [T("e3", "\u062A\u0645\u0631\u064A\u0646 \u0645\u0642\u0627\u0648\u0645\u0629 20 \u062F\u0642\u064A\u0642\u0629")] },
+      w0: { hair: [T("h7", "\u062E\u0644 \u0627\u0644\u062A\u0641\u0627\u062D \u0644\u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u0641\u0631\u0648\u0629")], skin: [T("s8", "\u0645\u0627\u0633\u0643 \u0627\u0644\u0631\u0632")] },
+      w1: { hair: [T("h8", "\u0645\u0627\u0633\u0643 \u062A\u0643\u062B\u064A\u0641 \u0644\u0644\u0641\u0631\u0648\u0629 + \u0632\u064A\u062A \u0644\u0628\u0627\u0642\u064A \u0627\u0644\u0634\u0639\u0631")], body: [T("b5", "\u062A\u0642\u0634\u064A\u0631 \u0627\u0644\u062C\u0633\u0645")], sport: [T("e4", "\u062A\u0645\u0631\u064A\u0646 \u0645\u0642\u0627\u0648\u0645\u0629 20 \u062F\u0642\u064A\u0642\u0629")] },
+      w2: { nails: [T("n2", "\u0628\u0631\u062F \u0648\u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u0623\u0638\u0627\u0641\u0631")] },
+      w3: { hair: [T("h9", "\u0645\u0627\u0633\u0643 \u0644\u0644\u0634\u0639\u0631")], sport: [T("e5", "\u062A\u0645\u0631\u064A\u0646 \u0645\u0642\u0627\u0648\u0645\u0629 20 \u062F\u0642\u064A\u0642\u0629")] },
+      w4: { hair: [T("h10", "\u0645\u0642\u0634\u0631 \u0644\u0644\u0641\u0631\u0648\u0629")], skin: [T("s9", "\u0645\u0627\u0633\u0643 \u0627\u0644\u0643\u0631\u0643\u0645")], body: [T("b6", "\u0627\u0644\u062D\u0645\u0627\u0645 \u0627\u0644\u0645\u063A\u0631\u0628\u064A (\u0635\u0627\u0628\u0648\u0646 \u0645\u063A\u0631\u0628\u064A + \u0644\u064A\u0641\u0629 + \u062A\u0631\u0637\u064A\u0628)")] },
+      w5: { hair: [T("h11", "\u0633\u062F\u0631 \u0623\u0648 \u062D\u0646\u0627\u0621")], body: [T("b7", "\u062A\u0631\u0637\u064A\u0628 \u0625\u0636\u0627\u0641\u064A \u0628\u0627\u0644\u0632\u064A\u0648\u062A")] }
+    };
+  }, range2 = function() {
+    const s = parse(S.settings.start);
+    let e = null;
+    for (let i = 0; i < 420; i++) {
+      const d = addD(s, i), h = hij2(d);
+      if (h && h.m === 9 && h.d === 29) {
+        e = d;
+        break;
+      }
+    }
+    if (!e) e = new Date(2027, 2, 8);
+    if (e < s) e = s;
+    const out = [];
+    for (let d = s; d <= e; d = addD(d, 1)) out.push(d);
+    return out;
+  }, groups2 = function(k) {
+    const d = parse(k), r = S.routine, w = r["w" + d.getDay()] || {}, ex = (S.days[k] || {}).extra || [];
+    return CATS.map((c) => {
+      var _a;
+      return { c, list: [...((_a = r.daily) == null ? void 0 : _a[c.k]) || [], ...w[c.k] || []].filter((t) => t.t && t.t.trim()).concat(c.k === "food" && (S.days[k] || {}).period ? PERIOD : [], c.k === "laser" ? laserTasks2(k) : [], ex.filter((x) => x.c === c.k).map((x) => __spreadProps(__spreadValues({}, x), { x: 1 }))) };
+    });
+  }, stat2 = function(k) {
+    let n = 0, dn = 0;
+    const done = (S.days[k] || {}).done || {};
+    for (const g of groups2(k)) for (const t of g.list) {
+      n++;
+      if (done[t.id]) dn++;
+    }
+    return { n, dn, p: n ? dn / n : 0, full: n > 0 && dn === n };
+  }, setSync2 = function(s) {
+    $("#sync").textContent = { ok: "\u0645\u062D\u0641\u0648\u0638 \u0641\u064A \u062D\u0633\u0627\u0628\u0643 \u2713", err: "\u062A\u0639\u0630\u0651\u0631 \u0627\u0644\u062D\u0641\u0638\u060C \u0628\u0646\u062D\u0627\u0648\u0644 \u0645\u0631\u0629 \u062B\u0627\u0646\u064A\u0629", local: "\u0635\u062D\u0651\u0627\u062A\u0643 \u0645\u062D\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u062C\u0647\u0627\u0632", wait: "\u064A\u062A\u0645 \u0627\u0644\u062D\u0641\u0638\u2026" }[s];
+  }, docData2 = function(doc) {
+    return doc === "settings" ? S.settings : doc === "routine2" ? S.routine : doc === "laser" ? S.laser : S.days[doc.slice(1)] || {};
+  }, save2 = function(doc) {
+    try {
+      localStorage.setItem(LS, JSON.stringify(S));
+    } catch (e) {
+    }
+    dirty.add(doc);
+    if (!ready) return;
+    setSync2("wait");
+    clearTimeout(timers[doc]);
+    timers[doc] = setTimeout(() => flush(doc), 600);
+  }, calc2 = function() {
+    const t = todayK();
+    let n = 0, dn = 0, full = 0, best = 0, run = 0;
+    for (const d2 of DAYS) {
+      const k = key(d2);
+      if (k > t) break;
+      const s = stat2(k);
+      n += s.n;
+      dn += s.dn;
+      if (s.full) {
+        full++;
+        run++;
+        best = Math.max(best, run);
+      } else run = 0;
+    }
+    let st = 0, d = parse(t);
+    if (!stat2(t).full) d = addD(d, -1);
+    while (key(d) >= S.settings.start && stat2(key(d)).full) {
+      st++;
+      d = addD(d, -1);
+    }
+    return { t, n, dn, full, best, st, today: Math.round(stat2(t).p * 100) };
+  }, renderHero2 = function() {
+    const { t, n, dn, full, best, st } = calc2();
+    const p = n ? Math.round(dn / n * 100) : 0;
+    $("#pct").textContent = p + "%";
+    $("#ringfg").style.strokeDashoffset = 377 - 377 * p / 100;
+    $("#st-streak").textContent = st;
+    $("#st-full").textContent = full;
+    const end = DAYS[DAYS.length - 1];
+    const left = Math.max(0, Math.round((end - parse(t)) / 864e5) + (t <= key(end) ? 1 : 0));
+    $("#st-left").textContent = left;
+    const idx = Math.max(0, Math.round((parse(t) - DAYS[0]) / 864e5));
+    $("#quote").textContent = QUOTES[idx % QUOTES.length];
+    const ram = DAYS.filter((x) => {
+      const h = hij2(x);
+      return h && h.m === 9;
+    });
+    const B = [["\u0623\u0648\u0644 \u064A\u0648\u0645 \u0643\u0627\u0645\u0644", full >= 1], ["3 \u0623\u064A\u0627\u0645 \u0648\u0631\u0627 \u0628\u0639\u0636", best >= 3], ["\u0623\u0633\u0628\u0648\u0639 \u0643\u0627\u0645\u0644", best >= 7], ["\u0623\u0633\u0628\u0648\u0639\u064A\u0646 \u0628\u0644\u0627 \u062A\u0648\u0642\u0641", best >= 14], ["10 \u0623\u064A\u0627\u0645 \u0645\u0643\u062A\u0645\u0644\u0629", full >= 10], ["\u0646\u0635 \u0627\u0644\u0631\u062D\u0644\u0629", full >= Math.ceil(DAYS.length / 2)], ["\u0631\u0645\u0636\u0627\u0646 \u0645\u062A\u0648\u0647\u0651\u062C", ram.length > 0 && ram.every((x) => stat2(key(x)).full)]];
+    $("#badges").innerHTML = B.map(([n2, ok]) => '<span class="bdg '.concat(ok ? "on" : "", '">').concat(FLOWER).concat(n2, "</span>")).join("");
+    const g = $("#goal");
+    if (document.activeElement !== g) g.value = S.settings.goal || "";
+  }, renderCal2 = function() {
+    const t = todayK();
+    let out = "", cur = null, buf = [];
+    const flushM = () => {
+      if (!cur) return;
+      const off = (buf[0].getDay() + 1) % 7;
+      out += '<div class="month"><h3>'.concat(esc(cur), '</h3><div class="grid">').concat(["\u0633", "\u062D", "\u0646", "\u062B", "\u0631", "\u062E", "\u062C"].map((x) => '<div class="wd">'.concat(x, "</div>")).join("")).concat("<span></span>".repeat(off)).concat(buf.map((d) => {
+        const k = key(d), s = stat2(k), h = hij2(d);
+        const cls = [k > t ? "fut" : "", k === t ? "today" : "", k === sel ? "sel" : "", s.full ? "full" : "", h && h.m === 9 ? "ram" : ""].join(" ");
+        return '<button class="cell '.concat(cls, '" data-k="').concat(k, '" aria-label="').concat(WDN[d.getDay()], " ").concat(esc(HL ? HL.format(d) : ""), " ").concat(GS.format(d)).concat(s.full ? "\u060C \u0645\u0643\u062A\u0645\u0644" : "", '"><i style="--p:').concat(s.p, '"></i>').concat(s.full ? '<span class="ck">'.concat(CK, "</span>") : "").concat(lzMark2(k), "<b>").concat(h ? h.d : d.getDate(), "</b><small>").concat(GS.format(d), "</small></button>");
+      }).join(""), "</div></div>");
+      buf = [];
+    };
+    for (const d of DAYS) {
+      const lbl = HM && hij2(d) ? HM.format(d) : new Intl.DateTimeFormat("ar", { month: "long", year: "numeric" }).format(d);
+      if (lbl !== cur) {
+        flushM();
+        cur = lbl;
+      }
+      buf.push(d);
+    }
+    flushM();
+    $("#cal").innerHTML = out;
+  }, cheer2 = function(s) {
+    if (!s.n) return "\u064A\u0648\u0645 \u0631\u0627\u062D\u0629\u060C \u062F\u0644\u0651\u0639\u064A \u0646\u0641\u0633\u0643 \u0628\u0637\u0631\u064A\u0642\u062A\u0643";
+    if (s.full) return "\u064A\u0627 \u0628\u0637\u0644\u0629! \u062E\u0644\u0651\u0635\u062A\u064A \u064A\u0648\u0645\u0643 \u0643\u0627\u0645\u0644";
+    if (s.p >= 0.5) return "\u0642\u0631\u0628\u062A\u064A\u060C \u0628\u0627\u0642\u064A \u0634\u0648\u064A \u0648\u062A\u0643\u0645\u0644\u064A\u0646";
+    if (s.dn) return "\u0628\u062F\u0627\u064A\u0629 \u062D\u0644\u0648\u0629\u060C \u0643\u0645\u0651\u0644\u064A";
+    return "\u064A\u0644\u0627 \u0646\u0628\u062F\u0623 \u0628\u062E\u0637\u0648\u0629 \u0635\u063A\u064A\u0631\u0629";
+  }, renderDay2 = function() {
+    const k = sel, d = parse(k), s = stat2(k), day = S.days[k] || {}, done = day.done || {}, h = hij2(d);
+    $("#day").innerHTML = '<div class="dhead"><div><h2>'.concat(WDN[d.getDay()], " ").concat(esc(HL && h ? HL.format(d) : ""), "</h2><p>").concat(GF.format(d)).concat(k === todayK() ? " \xB7 \u0627\u0644\u064A\u0648\u0645" : "", '</p></div>\n <button class="btn ').concat(s.full ? "" : "pri", ' allbtn" id="allBtn">').concat(CK).concat(s.full ? "\u0625\u0644\u063A\u0627\u0621 \u0627\u0644\u0635\u062D" : "\u062E\u0644\u0651\u0635\u062A \u064A\u0648\u0645\u064A \u0643\u0644\u0647", "</button></div>\n ").concat((() => {
+      const pi = pauseInfo2(k);
+      return pi ? '<div class="pause">'.concat(LZ, "<span>\u0641\u062A\u0631\u0629 \u0631\u0627\u062D\u0629 \u0628\u0639\u062F \u0627\u0644\u0644\u064A\u0632\u0631 (\u064A\u0648\u0645 ").concat(pi.i, " \u0645\u0646 ").concat(pi.P, ")").concat(pi.area ? " \xB7 " + esc(pi.area) : "", ": \u0623\u062C\u0651\u0644\u064A \u0627\u0644\u062A\u0642\u0634\u064A\u0631 \u0648\u0627\u0644\u062D\u0645\u0627\u0645 \u0627\u0644\u0645\u063A\u0631\u0628\u064A \u0648\u0627\u0644\u0645\u0627\u0633\u0643\u0627\u062A \u0648\u0627\u0644\u0639\u0637\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0637\u0642\u0629.</span></div>") : "";
+    })(), '<div class="bar"><i style="width:').concat(Math.round(s.p * 100), '%"></i></div><p class="cheer">').concat(cheer2(s), " \xB7 ").concat(s.dn, "/").concat(s.n, '</p>\n <div class="cats">').concat(groups2(k).filter((g) => g.c.k !== "laser" || g.list.length).map((g) => '<section class="cat"><h3>'.concat(g.c.i, "<span>").concat(g.c.n, "</span><em>").concat(g.list.filter((t) => done[t.id]).length, "/").concat(g.list.length, "</em></h3><ul>").concat(g.list.length ? g.list.map((t) => '<li><label class="tk"><input type="checkbox" data-id="'.concat(esc(t.id), '" ').concat(done[t.id] ? "checked" : "", '><span class="bx">').concat(CK, '</span><span class="tt">').concat(esc(t.t), "</span></label>").concat(t.x ? '<button class="del" data-x="'.concat(esc(t.id), '" aria-label="\u062D\u0630\u0641 \u0627\u0644\u0645\u0647\u0645\u0629">\xD7</button>') : "", "</li>")).join("") : '<li class="empty">\u0645\u0627 \u0641\u064A\u0647 \u0645\u0647\u0627\u0645 \u0627\u0644\u064A\u0648\u0645</li>', '</ul>\n <form class="add" data-c="').concat(g.c.k, '"><input aria-label="\u0645\u0647\u0645\u0629 \u0625\u0636\u0627\u0641\u064A\u0629 \u0644\u0640').concat(g.c.n, '" placeholder="\u0623\u0636\u064A\u0641\u064A \u0645\u0647\u0645\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u064A\u0648\u0645\u2026"><button aria-label="\u0625\u0636\u0627\u0641\u0629">+</button></form></section>')).join(""), '</div>\n <div class="note"><label for="note">\u0645\u0644\u0627\u062D\u0638\u0627\u062A\u064A \u0627\u0644\u064A\u0648\u0645</label><textarea id="note" placeholder="\u0648\u0634 \u0627\u0633\u062A\u062E\u062F\u0645\u062A\u064A\u061F \u0643\u064A\u0641 \u062D\u0633\u064A\u062A\u064A \u0628\u0634\u0639\u0631\u0643 \u0648\u0628\u0634\u0631\u062A\u0643\u061F \u0627\u0643\u062A\u0628\u064A \u0627\u0644\u0644\u064A \u0641\u064A \u0628\u0627\u0644\u0643\u2026"></textarea></div>\n <div class="mood"><button class="btn ').concat(day.period ? "pri" : "", '" id="perBtn" aria-pressed="').concat(!!day.period, '" style="width:auto;height:auto;padding:8px 16px;margin-left:auto">').concat(day.period ? "\u0623\u064A\u0627\u0645 \u0627\u0644\u062F\u0648\u0631\u0629 \u2713" : "\u0623\u0646\u0627 \u0641\u064A \u0623\u064A\u0627\u0645 \u0627\u0644\u062F\u0648\u0631\u0629", '</button></div>\n <div class="mood"><span class="moodl">\u0643\u064A\u0641 \u0643\u0627\u0646 \u064A\u0648\u0645\u0643\u061F</span>').concat([1, 2, 3, 4, 5].map((i) => '<button data-m="'.concat(i, '" class="').concat((day.mood || 0) >= i ? "on" : "", '" aria-label="').concat(i, ' \u0645\u0646 5" aria-pressed="').concat((day.mood || 0) >= i, '">').concat(HEART, "</button>")).join(""), '</div>\n <p class="sample">\u0627\u0644\u0634\u0639\u0631 \u0648\u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0627\u0644\u062C\u0633\u0645 \u0648\u0627\u0644\u062A\u063A\u0630\u064A\u0629 \u0645\u0646 \u062C\u062F\u0648\u0644 \u0646\u0648\u0646\u0627 \xB7 \u0627\u0644\u0623\u0638\u0627\u0641\u0631 \u0648\u0627\u0644\u0631\u064A\u0627\u0636\u0629 \u0627\u0642\u062A\u0631\u0627\u062D \u0645\u0628\u062F\u0626\u064A \u062A\u0642\u062F\u0631\u064A\u0646 \u062A\u0639\u062F\u0651\u0644\u064A\u0646\u0647 \u0645\u0646 \xAB\u062A\u0639\u062F\u064A\u0644 \u0627\u0644\u0631\u0648\u062A\u064A\u0646\xBB.<br>\u062C\u0631\u0651\u0628\u064A \u0623\u064A \u062E\u0644\u0637\u0629 \u0623\u0648 \u0645\u0627\u0633\u0643 \u0645\u0646\u0632\u0644\u064A \u0639\u0644\u0649 \u0645\u0633\u0627\u062D\u0629 \u0635\u063A\u064A\u0631\u0629 \u0623\u0648\u0644\u060C \u0648\u0644\u0627 \u062A\u062D\u0637\u064A\u0646 \u0627\u0644\u062E\u0644\u0637\u0627\u062A \u0627\u0644\u0645\u0647\u064A\u0651\u062C\u0629 \u0639\u0644\u0649 \u0627\u0644\u0648\u062C\u0647 \u0623\u0648 \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u062D\u0633\u0627\u0633\u0629.</p>');
+    $("#note").value = day.note || "";
+  }, renderAll2 = function() {
+    DAYS = range2();
+    if (sel < key(DAYS[0]) || sel > key(DAYS[DAYS.length - 1])) sel = key(DAYS[0]);
+    renderHero2();
+    renderCal2();
+    renderDay2();
+    renderLaser2();
+  }, toast2 = function(m) {
+    const e = $("#toast");
+    e.textContent = m;
+    e.classList.add("show");
+    clearTimeout(tt);
+    tt = setTimeout(() => e.classList.remove("show"), 2600);
+  }, burst2 = function(el) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const r = el.getBoundingClientRect();
+    for (let i = 0; i < 12; i++) {
+      const h = document.createElement("span");
+      h.className = "heart";
+      h.innerHTML = HEART;
+      h.style.left = r.left + r.width / 2 - 11 + "px";
+      h.style.top = r.top + "px";
+      h.style.setProperty("--x", Math.random() * 240 - 120 + "px");
+      h.style.setProperty("--r", Math.random() * 90 - 45 + "deg");
+      h.style.animationDelay = i * 40 + "ms";
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 1500);
+    }
+  }, changed2 = function(k, before, el) {
+    save2("d" + k);
+    const s = stat2(k);
+    renderHero2();
+    renderCal2();
+    if (s.full && !before) {
+      burst2(el);
+      toast2(WIN[Math.floor(Math.random() * WIN.length)]);
+    }
+  }, renderEd2 = function() {
+    $("#tabs").innerHTML = TABS.map(([k, n]) => '<button data-t="'.concat(k, '" class="').concat(k === tab ? "on" : "", '">').concat(n, "</button>")).join("");
+    $("#hint").textContent = tab === "daily" ? "\u0647\u0630\u064A \u0627\u0644\u0645\u0647\u0627\u0645 \u062A\u0638\u0647\u0631 \u0641\u064A \u0643\u0644 \u0623\u064A\u0627\u0645 \u0627\u0644\u0631\u062D\u0644\u0629." : "\u0647\u0630\u064A \u0627\u0644\u0645\u0647\u0627\u0645 \u062A\u0638\u0647\u0631 \u0628\u0633 \u064A\u0648\u0645 " + TABS.find((x) => x[0] === tab)[1] + "\u060C \u0641\u0648\u0642 \u0645\u0647\u0627\u0645 \u0643\u0644 \u064A\u0648\u0645.";
+    const r = S.routine[tab] || {};
+    $("#ebody").innerHTML = CATS.map((c) => '<div class="ecat"><h3>'.concat(c.i).concat(c.n, "</h3>").concat((r[c.k] || []).map((t) => '<div class="row"><input data-c="'.concat(c.k, '" data-id="').concat(esc(t.id), '" value="').concat(esc(t.t), '" aria-label="\u0645\u0647\u0645\u0629 ').concat(c.n, '" placeholder="\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u0645\u0647\u0645\u0629\u2026"><button class="del" data-c="').concat(c.k, '" data-id="').concat(esc(t.id), '" aria-label="\u062D\u0630\u0641">\xD7</button></div>')).join(""), '<button class="addrow" data-c="').concat(c.k, '">+ \u0645\u0647\u0645\u0629 ').concat(c.n, "</button></div>")).join("");
+    $("#startIn").value = S.settings.start;
+  }, openEd2 = function() {
+    renderEd2();
+    $("#ov").classList.add("open");
+    $("#closeEd").focus();
+  }, closeEd2 = function() {
+    $("#ov").classList.remove("open");
+    renderAll2();
+    $("#editBtn").focus();
+  }, evOn2 = function(k) {
+    return (S.laser.events || []).filter((e) => e && e.date === k);
+  }, lzMark2 = function(k) {
+    const ev = evOn2(k);
+    if (ev.some((e) => e.type === "laser")) return '<span class="lz">'.concat(LZ, "</span>");
+    if (ev.length) return '<span class="lz su"></span>';
+    return "";
+  }, laserTasks2 = function(k) {
+    const L = S.laser, out = [], d = parse(k), P = clampN(L.pauseDays, 0, 14, 3), OD = clampN(L.oilDays, 0, 90, 7);
+    for (const e of L.events || []) {
+      if (!e || !okD(e.date)) continue;
+      const diff = Math.round((d - parse(e.date)) / 864e5), ar = e.area ? " \xB7 " + e.area : "";
+      if (e.type === "sugar") {
+        if (diff === 0) out.push({ id: "L" + e.id, t: "\u062D\u0644\u0627\u0648\u0629" + ar });
+        if (L.oilSugar && diff >= 0 && diff < OD) out.push({ id: "Lo" + e.id, t: "\u0632\u064A\u062A \u062A\u0642\u0644\u064A\u0644 \u0627\u0644\u0646\u0645\u0648" + ar });
+        continue;
+      }
+      for (const st of L.steps || []) if (st && diff === st.off && String(st.t || "").trim()) out.push({ id: "L" + (st.main ? "" : st.id) + e.id, t: (st.ph ? st.ph + " \xB7 " : "") + st.t + (st.main ? ar : "") });
+      if (diff >= 1 && diff <= P) {
+        out.push({ id: "Lq" + diff + e.id, t: "\u0631\u0627\u062D\u0629 \u064A\u0648\u0645 ".concat(diff, " \u0645\u0646 ").concat(P, " \xB7 \u0644\u0627 \u062A\u0642\u0634\u064A\u0631 \u0648\u0644\u0627 \u062D\u0645\u0627\u0645 \u0645\u063A\u0631\u0628\u064A \u0648\u0644\u0627 \u0639\u0637\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0637\u0642\u0629") });
+        if (diff === 1) out.push({ id: "Lsun" + e.id, t: "\u0648\u0627\u0642\u064A \u0634\u0645\u0633 \u0623\u0648 \u063A\u0637\u064A \u0627\u0644\u0645\u0646\u0637\u0642\u0629" });
+      }
+      if (diff === P + 1 && P > 0) out.push({ id: "Lr" + e.id, t: "\u062E\u0644\u0635\u062A \u0627\u0644\u0631\u0627\u062D\u0629 \xB7 \u0631\u062C\u0639\u064A \u0644\u0631\u0648\u062A\u064A\u0646\u0643 \u0627\u0644\u0639\u0627\u062F\u064A \u0644\u0644\u0645\u0646\u0637\u0642\u0629" });
+      const os = L.oilStart === "session" ? 0 : P + 1;
+      if (diff >= os && diff < os + OD) out.push({ id: "Lo" + e.id, t: "\u0632\u064A\u062A \u062A\u0642\u0644\u064A\u0644 \u0627\u0644\u0646\u0645\u0648" + ar });
+    }
+    return out;
+  }, pauseInfo2 = function(k) {
+    const L = S.laser, P = clampN(L.pauseDays, 0, 14, 3), d = parse(k);
+    for (const e of L.events || []) {
+      if (!e || e.type !== "laser" || !okD(e.date)) continue;
+      const diff = Math.round((d - parse(e.date)) / 864e5);
+      if (diff >= 1 && diff <= P) return { i: diff, P, area: e.area || "" };
+    }
+    return null;
+  }, syncLzDate2 = function() {
+    const i = $("#lzd");
+    if (document.activeElement !== i) i.value = sel;
+  }, renderSteps2 = function() {
+    const L = S.laser, P = clampN(L.pauseDays, 0, 14, 3), OD = clampN(L.oilDays, 0, 90, 7);
+    const order = ["\u0642\u0628\u0644\u0647\u0627 \u0628\u064A\u0648\u0645", "\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629", "\u0627\u0644\u062C\u0644\u0633\u0629", "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629 \u0628\u06404 \u0633\u0627\u0639\u0627\u062A", "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629"];
+    const st = (L.steps || []).slice();
+    const phs = [...new Set(order.concat(st.map((x) => x.ph)))].filter((ph) => st.some((x) => x.ph === ph));
+    let h = phs.map((ph) => '<li class="'.concat(ph === "\u0627\u0644\u062C\u0644\u0633\u0629" ? "main" : "", '"><b>').concat(esc(ph), "</b>").concat(st.filter((x) => x.ph === ph).map((x) => '<div class="row"><input data-s="'.concat(esc(x.id), '" value="').concat(esc(x.t), '" aria-label="').concat(esc(ph), '" placeholder="\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u062E\u0637\u0648\u0629\u2026">').concat(x.main ? "" : '<button class="del" data-ds="'.concat(esc(x.id), '" aria-label="\u062D\u0630\u0641 \u0627\u0644\u062E\u0637\u0648\u0629">\xD7</button>'), "</div>")).join(""), "\n  ").concat(ph === "\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629" || ph === "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629" ? '<button class="addrow" data-as="'.concat(ph, '">+ \u062E\u0637\u0648\u0629 ').concat(ph, "</button>") : "", "</li>")).join("");
+    h += "<li><b>\u0623\u064A\u0627\u0645 \u0627\u0644\u0631\u0627\u062D\u0629 (".concat(P, " \u0623\u064A\u0627\u0645)</b><p>\u0648\u0642\u0641\u064A \u0627\u0644\u0639\u0646\u0627\u064A\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0637\u0642\u0629: \u0644\u0627 \u062A\u0642\u0634\u064A\u0631 \u0648\u0644\u0627 \u062D\u0645\u0627\u0645 \u0645\u063A\u0631\u0628\u064A \u0648\u0644\u0627 \u0639\u0637\u0648\u0631. \u0648\u0623\u0648\u0644 \u064A\u0648\u0645 \u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629 \u0648\u0627\u0642\u064A \u0634\u0645\u0633 \u0623\u0648 \u062A\u063A\u0637\u064A\u0629.</p></li>");
+    h += '<li class="main"><b>\u0627\u0644\u064A\u0648\u0645 '.concat(P + 1, "</b><p>\u062A\u0631\u062C\u0639\u064A\u0646 \u0644\u0631\u0648\u062A\u064A\u0646\u0643 \u0627\u0644\u0639\u0627\u062F\u064A").concat(OD ? L.oilStart === "session" ? "" : "\u060C \u0648\u064A\u0628\u062F\u0623 \u0632\u064A\u062A \u062A\u0642\u0644\u064A\u0644 \u0627\u0644\u0646\u0645\u0648 " + OD + " \u0623\u064A\u0627\u0645" : "", " \u{1F497}</p></li>");
+    $("#lzsteps").innerHTML = h;
+  }, renderLaser2 = function() {
+    const L = S.laser, t = todayK(), ae = document.activeElement;
+    const setV = (id, v) => {
+      const i = $(id);
+      if (ae !== i) i.value = v;
+    };
+    setV("#lzgap", L.gap);
+    setV("#lzoil", L.oilDays);
+    setV("#lzev", L.every);
+    setV("#lzpause", L.pauseDays);
+    $("#lzostart").value = L.oilStart === "session" ? "session" : "resume";
+    $("#lzos").checked = !!L.oilSugar;
+    if (!$("#lzd").value) syncLzDate2();
+    $("#lzf").querySelectorAll("[data-ty]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.ty === lzType));
+    $("#lzautoL").hidden = lzType !== "sugar";
+    const ev = (L.events || []).filter((e) => e && okD(e.date)).sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+    const nx = ev.find((e) => e.type === "laser" && e.date >= t), nxt = $("#lznext");
+    if (nx) {
+      const n = Math.round((parse(nx.date) - parse(t)) / 864e5), d = parse(nx.date);
+      nxt.innerHTML = '<span>\u062C\u0644\u0633\u0629 \u0627\u0644\u0644\u064A\u0632\u0631 \u0627\u0644\u062C\u0627\u064A\u0629</span><b></b><span class="w"></span>';
+      nxt.querySelector("b").textContent = n === 0 ? "\u0627\u0644\u064A\u0648\u0645" : n === 1 ? "\u0628\u0643\u0631\u0629" : "\u0628\u0639\u062F " + n + " \u064A\u0648\u0645";
+      nxt.querySelector(".w").textContent = WDN[d.getDay()] + " " + GF.format(d) + (nx.area ? " \xB7 " + nx.area : "");
+    } else nxt.innerHTML = "<span>\u0645\u0627 \u0641\u064A\u0647 \u062C\u0644\u0633\u0629 \u0644\u064A\u0632\u0631 \u0645\u062D\u062C\u0648\u0632\u0629 \u0644\u0644\u062D\u064A\u0646. \u0627\u062E\u062A\u0627\u0631\u064A \u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0648\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0648\u0627\u062D\u062C\u0632\u064A\u0647\u0627.</span>";
+    const pi = pauseInfo2(t);
+    if (pi) {
+      const sp = document.createElement("span");
+      sp.className = "w";
+      sp.textContent = "\xB7 \u0627\u0644\u064A\u0648\u0645 \u0631\u0627\u062D\u0629 ".concat(pi.i, " \u0645\u0646 ").concat(pi.P);
+      nxt.appendChild(sp);
+    }
+    $("#lztl").innerHTML = ev.length ? ev.map((e) => {
+      const d = parse(e.date), n = Math.round((d - parse(t)) / 864e5), dn = !!((S.days[e.date] || {}).done || {})["L" + e.id], h = hij2(d);
+      const st = dn ? "\u062A\u0645 \u2713" : n === 0 ? "\u0627\u0644\u064A\u0648\u0645" : n > 0 ? "\u0628\u0639\u062F " + n + " \u064A\u0648\u0645" : "\u0641\u0627\u062A";
+      return '<li class="'.concat(e.type === "laser" ? "lsr" : "", " ").concat(n < 0 || dn ? "past" : "", '"><button class="go" data-k="').concat(e.date, '"><b>').concat(e.type === "laser" ? "\u062C\u0644\u0633\u0629 \u0644\u064A\u0632\u0631" : "\u062D\u0644\u0627\u0648\u0629", '<span class="ar"></span></b><small>').concat(WDN[d.getDay()], " ").concat(esc(h && HL ? HL.format(d) + " \xB7 " : "")).concat(GF.format(d), '</small></button><span class="st">').concat(st, '</span><button class="del" data-e="').concat(esc(e.id), '" aria-label="\u062D\u0630\u0641">\xD7</button></li>');
+    }).join("") : '<li class="empty">\u062E\u0637\u062A\u0643 \u0641\u0627\u0636\u064A\u0629 \u0644\u0644\u062D\u064A\u0646.</li>';
+    ev.forEach((e, i) => {
+      const sp = $("#lztl").children[i].querySelector(".ar");
+      if (sp) sp.textContent = e.area ? " \xB7 " + e.area : "";
+    });
+    if (!$("#lzsteps").contains(ae)) renderSteps2();
+  };
+  var hij = hij2, defRoutine = defRoutine2, range = range2, groups = groups2, stat = stat2, setSync = setSync2, docData = docData2, save = save2, calc = calc2, renderHero = renderHero2, renderCal = renderCal2, cheer = cheer2, renderDay = renderDay2, renderAll = renderAll2, toast = toast2, burst = burst2, changed = changed2, renderEd = renderEd2, openEd = openEd2, closeEd = closeEd2, evOn = evOn2, lzMark = lzMark2, laserTasks = laserTasks2, pauseInfo = pauseInfo2, syncLzDate = syncLzDate2, renderSteps = renderSteps2, renderLaser = renderLaser2;
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const CK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const HEART = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>';
+  const FLOWER = '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6.5" r="4"/><circle cx="17.2" cy="10.3" r="4"/><circle cx="15.2" cy="16.5" r="4"/><circle cx="8.8" cy="16.5" r="4"/><circle cx="6.8" cy="10.3" r="4"/><circle cx="12" cy="12" r="3" fill="#fff"/></svg>';
+  const CATS = [
+    { k: "hair", n: "\u0627\u0644\u0634\u0639\u0631", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 28c-3-6-1-12 2-17s7-7 11-5c4 2 4 8 2 13s-1 7 1 9"/><path d="M13 27c-1-5 0-9 2-13"/><path d="M18 27c-1-4 0-8 2-11"/></svg>' },
+    { k: "skin", n: "\u0627\u0644\u0628\u0634\u0631\u0629", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><ellipse cx="16" cy="16" rx="9.5" ry="11.5"/><path d="M12 14h.01M20 14h.01M12.5 20c2 2 5 2 7 0"/><path d="M26 6l1 2 2 1-2 1-1 2-1-2-2-1 2-1z" fill="currentColor"/></svg>' },
+    { k: "body", n: "\u0627\u0644\u062C\u0633\u0645", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 3c5 7 9 11.5 9 16.5a9 9 0 0 1-18 0C7 14.5 11 10 16 3z"/><path d="M12 20a4 4 0 0 0 4 4" stroke-linecap="round"/></svg>' },
+    { k: "nails", n: "\u0627\u0644\u0623\u0638\u0627\u0641\u0631", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="13" y="3" width="6" height="8" rx="1.5"/><path d="M10 13h12l1 3v10a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3V16z"/><path d="M12 20h8" stroke-linecap="round"/></svg>' },
+    { k: "food", n: "\u0627\u0644\u062A\u063A\u0630\u064A\u0629", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10c-3-3-10-2-10 6 0 7 5 12 8 12 1 0 1.5-.5 2-.5s1 .5 2 .5c3 0 8-5 8-12 0-8-7-9-10-6z"/><path d="M16 10c0-3 1-5 4-6"/></svg>' },
+    { k: "laser", n: "\u0627\u0644\u0644\u064A\u0632\u0631", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4 4M20.5 20.5l4 4M24.5 7.5l-4 4M11.5 20.5l-4 4"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>' },
+    { k: "sport", n: "\u0627\u0644\u0631\u064A\u0627\u0636\u0629", i: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="5.5" r="2.5"/><path d="M11 13l5-3 4 3 3 4"/><path d="M16 10l-2 8 5 4v6"/><path d="M14 18l-4 5H6"/></svg>' }
+  ];
+  const WDN = ["\u0627\u0644\u0623\u062D\u062F", "\u0627\u0644\u0627\u062B\u0646\u064A\u0646", "\u0627\u0644\u062B\u0644\u0627\u062B\u0627\u0621", "\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621", "\u0627\u0644\u062E\u0645\u064A\u0633", "\u0627\u0644\u062C\u0645\u0639\u0629", "\u0627\u0644\u0633\u0628\u062A"];
+  const QUOTES = ["\u0627\u0644\u0627\u0633\u062A\u0645\u0631\u0627\u0631 \u0623\u062C\u0645\u0644 \u0645\u0646 \u0627\u0644\u0643\u0645\u0627\u0644.", "\u062E\u0637\u0648\u0629 \u0635\u063A\u064A\u0631\u0629 \u0627\u0644\u064A\u0648\u0645\u060C \u062A\u0648\u0647\u0651\u062C \u064A\u0628\u0627\u0646 \u0628\u0627\u0644\u0639\u064A\u062F.", "\u0627\u0647\u062A\u0645\u0627\u0645\u0643 \u0628\u0646\u0641\u0633\u0643 \u0645\u0648 \u0631\u0641\u0627\u0647\u064A\u0629\u060C \u0647\u0648 \u062D\u0628.", "\u0628\u0634\u0631\u062A\u0643 \u062A\u0634\u0643\u0631\u0643 \u0639\u0644\u0649 \u0643\u0644 \u0644\u064A\u0644\u0629 \u0646\u0645\u062A\u064A \u0641\u064A\u0647\u0627 \u0628\u062F\u0648\u0646 \u0645\u0643\u064A\u0627\u062C.", "\u0634\u0648\u064A \u0643\u0644 \u064A\u0648\u0645 \u064A\u0633\u0648\u064A \u0641\u0631\u0642 \u0643\u0628\u064A\u0631.", "\u0623\u0646\u062A\u0650 \u062A\u0633\u062A\u0627\u0647\u0644\u064A\u0646 \u0647\u0627\u0644\u0648\u0642\u062A \u0644\u0646\u0641\u0633\u0643.", "\u0644\u0627 \u062A\u0642\u0627\u0631\u0646\u064A\u0646 \u0628\u062F\u0627\u064A\u062A\u0643 \u0628\u0646\u0647\u0627\u064A\u0629 \u063A\u064A\u0631\u0643.", "\u0627\u0644\u062C\u0645\u0627\u0644 \u0627\u0644\u062D\u0642\u064A\u0642\u064A \u064A\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0631\u0627\u062D\u0629 \u0648\u0627\u0644\u0645\u0627\u0621 \u0648\u0627\u0644\u0646\u0648\u0645 \u0627\u0644\u0632\u064A\u0646.", "\u062D\u062A\u0649 \u0644\u0648 \u064A\u0648\u0645 \u0635\u0639\u0628\u060C \u0635\u062D\u0651\u0629 \u0648\u062D\u062F\u0629 \u062A\u0643\u0641\u064A.", "\u0631\u0648\u062A\u064A\u0646\u0643 \u0647\u0648 \u0647\u062F\u064A\u062A\u0643 \u0644\u0646\u0641\u0633\u0643 \u0643\u0644 \u064A\u0648\u0645.", "\u0627\u0644\u0639\u064A\u062F \u064A\u0642\u0631\u0628\u060C \u0648\u0623\u0646\u062A\u0650 \u0643\u0644 \u064A\u0648\u0645 \u0623\u062D\u0644\u0649.", "\u0644\u0637\u0627\u0641\u062A\u0643 \u0645\u0639 \u0646\u0641\u0633\u0643 \u062A\u0628\u0627\u0646 \u0639\u0644\u0649 \u0648\u062C\u0647\u0643."];
+  const LS = "glow-ramadan-v1";
+  const pad = (n) => String(n).padStart(2, "0");
+  const key = (d) => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  const parse = (k) => {
+    const [a, b, c] = k.split("-").map(Number);
+    return new Date(a, b - 1, c);
+  };
+  const addD = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const todayK = () => key(/* @__PURE__ */ new Date());
+  const uid = () => Math.random().toString(36).slice(2, 9);
+  let HF = null, HM = null, HL = null;
+  try {
+    HF = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", { day: "numeric", month: "numeric", year: "numeric" });
+    HM = new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura-nu-latn", { month: "long", year: "numeric" });
+    HL = new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura-nu-latn", { day: "numeric", month: "long" });
+  } catch (e) {
+  }
+  const GF = new Intl.DateTimeFormat("ar-u-nu-latn", { day: "numeric", month: "long", year: "numeric" });
+  const GS = new Intl.DateTimeFormat("ar-u-nu-latn", { day: "numeric", month: "short" });
+  const PERIOD = [{ id: "p1", t: "\u0623\u064A\u0627\u0645 \u0627\u0644\u062F\u0648\u0631\u0629 \xB7 \u0631\u0627\u062D\u0629 \u0648\u0646\u0648\u0645 \u0643\u0627\u0641\u064A" }, { id: "p2", t: "\u0623\u064A\u0627\u0645 \u0627\u0644\u062F\u0648\u0631\u0629 \xB7 \u0633\u0648\u0627\u0626\u0644 \u062F\u0627\u0641\u0626\u0629 \u0648\u062A\u0631\u0637\u064A\u0628" }, { id: "p3", t: "\u0623\u064A\u0627\u0645 \u0627\u0644\u062F\u0648\u0631\u0629 \xB7 \u0623\u0643\u0644 \u063A\u0646\u064A \u0628\u0627\u0644\u062D\u062F\u064A\u062F (\u062E\u0636\u0627\u0631 \u0648\u0631\u0642\u064A\u0629\u060C \u0639\u062F\u0633)" }];
+  const defSteps = () => [
+    { id: "a", off: -1, ph: "\u0642\u0628\u0644\u0647\u0627 \u0628\u064A\u0648\u0645", t: "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u062D\u0644\u0627\u0642\u0629 (\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629 \u0628\u0640 12\u201324 \u0633\u0627\u0639\u0629)" },
+    { id: "b", off: -1, ph: "\u0642\u0628\u0644\u0647\u0627 \u0628\u064A\u0648\u0645", t: "\u0644\u0627 \u0634\u0645\u0633 \u0648\u0644\u0627 \u062A\u0633\u0645\u064A\u0631 \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0637\u0642\u0629" },
+    { id: "c", off: 0, ph: "\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629", t: "\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0646\u0638\u064A\u0641\u0629 \u0648\u0646\u0627\u0634\u0641\u0629" },
+    { id: "d", off: 0, ph: "\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629", t: "\u0628\u062F\u0648\u0646 \u0639\u0637\u0648\u0631 \u0648\u0644\u0627 \u062F\u064A\u0648\u062F\u0631\u0646\u062A \u0648\u0644\u0627 \u0643\u0631\u064A\u0645\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0637\u0642\u0629" },
+    { id: "e", off: 0, ph: "\u0642\u0628\u0644 \u0627\u0644\u062C\u0644\u0633\u0629", t: "\u0627\u062E\u062A\u0627\u0631\u064A \u062F\u0631\u062C\u0629 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629 \u0644\u0644\u0648\u0646 \u0628\u0634\u0631\u062A\u0643" },
+    { id: "s", off: 0, ph: "\u0627\u0644\u062C\u0644\u0633\u0629", t: "\u062C\u0644\u0633\u0629 \u0627\u0644\u0644\u064A\u0632\u0631 \u0627\u0644\u0645\u0646\u0632\u0644\u064A", main: 1 },
+    { id: "f", off: 0, ph: "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629 \u0628\u06404 \u0633\u0627\u0639\u0627\u062A", t: "\u062A\u0631\u0637\u064A\u0628 \u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0628\u0645\u0631\u0637\u0628 \u0644\u0637\u064A\u0641 \u0628\u062F\u0648\u0646 \u0639\u0637\u0631" },
+    { id: "g", off: 0, ph: "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629", t: "\u0644\u0627 \u0645\u0627\u0621 \u062D\u0627\u0631 \u0648\u0644\u0627 \u0633\u0627\u0648\u0646\u0627 \u0627\u0644\u064A\u0648\u0645" },
+    { id: "h", off: 0, ph: "\u0628\u0639\u062F \u0627\u0644\u062C\u0644\u0633\u0629", t: "\u0648\u0627\u0642\u064A \u0634\u0645\u0633 SPF 50 \u0623\u0648 \u063A\u0637\u064A \u0627\u0644\u0645\u0646\u0637\u0642\u0629" }
+  ];
+  const defLaser = () => ({ events: [], gap: 7, oilDays: 7, oilSugar: false, every: 14, pauseDays: 3, oilStart: "resume", steps: defSteps() });
+  let S = { settings: { start: "2026-12-15", goal: "" }, routine: defRoutine2(), days: {}, laser: defLaser() };
+  let hadLocal = false;
+  try {
+    const j = JSON.parse(localStorage.getItem(LS));
+    if (j && j.routine) {
+      S = { settings: __spreadValues(__spreadValues({}, S.settings), j.settings), routine: j.routine.ver === 2 ? j.routine : S.routine, days: j.days || {}, laser: __spreadValues(__spreadValues({}, defLaser()), j.laser || {}) };
+      hadLocal = true;
+    }
+  } catch (e) {
+  }
+  let sel = todayK();
+  const D = (k) => S.days[k] || (S.days[k] = { done: {}, extra: [], note: "", mood: 0 });
+  let DAYS = range2();
+  let db = null, base = null, ready = false;
+  const timers = {}, busy = {}, dirty = /* @__PURE__ */ new Set();
+  async function flush(doc) {
+    if (!ready) return;
+    if (busy[doc]) {
+      busy[doc] = 2;
+      return;
+    }
+    busy[doc] = 1;
+    try {
+      await db.doc(base + "/" + doc).set({ k: doc, v: JSON.parse(JSON.stringify(docData2(doc))) });
+      dirty.delete(doc);
+      setSync2("ok");
+    } catch (e) {
+      const c = e && e.code;
+      if (c === "invalid_argument" || c === "not_granted" || c === "revoked" || c === "capability_disabled") {
+        ready = false;
+        busy[doc] = 0;
+        setSync2("local");
+        return;
+      }
+      setSync2("err");
+      setTimeout(() => flush(doc), 5e3);
+    }
+    const again = busy[doc] === 2;
+    busy[doc] = 0;
+    if (again) flush(doc);
+  }
+  let tt;
+  const WIN = ["\u064A\u0627 \u0628\u0637\u0644\u0629! \u064A\u0648\u0645\u0643 \u0643\u0627\u0645\u0644", "\u0645\u0627 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647 \u0639\u0644\u064A\u0643\u060C \u0643\u0645\u0651\u0644\u062A\u064A", "\u0643\u0630\u0627 \u0627\u0644\u062A\u0648\u0647\u0651\u062C! \u064A\u0648\u0645 \u0645\u0643\u062A\u0645\u0644", "\u0641\u062E\u0648\u0631\u0629 \u0641\u064A\u0643\u060C \u064A\u0648\u0645 \u0648\u0631\u0627 \u064A\u0648\u0645"];
+  $("#cal").addEventListener("click", (e) => {
+    const b = e.target.closest(".cell");
+    if (!b) return;
+    sel = b.dataset.k;
+    renderCal2();
+    renderDay2();
+    syncLzDate2();
+    if (innerWidth <= 900) $("#day").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("#day").addEventListener("change", (e) => {
+    const c = e.target.closest("input[type=checkbox]");
+    if (!c) return;
+    const k = sel, before = stat2(k).full, day = D(k);
+    if (c.checked) day.done[c.dataset.id] = 1;
+    else delete day.done[c.dataset.id];
+    const id = c.dataset.id;
+    changed2(k, before, c.closest("label"));
+    renderDay2();
+    const n = $("#day").querySelector('input[data-id="'.concat(CSS.escape(id), '"]'));
+    n && n.focus();
+  });
+  $("#day").addEventListener("click", (e) => {
+    const k = sel;
+    if (e.target.closest("#allBtn")) {
+      const b = e.target.closest("#allBtn"), before = stat2(k).full, day = D(k);
+      if (before) day.done = {};
+      else for (const g of groups2(k)) for (const t of g.list) day.done[t.id] = 1;
+      if (!stat2(k).n) {
+        toast2("\u0645\u0627 \u0641\u064A\u0647 \u0645\u0647\u0627\u0645 \u0628\u0647\u0627\u0644\u064A\u0648\u0645");
+        return;
+      }
+      changed2(k, before, b);
+      renderDay2();
+      $("#allBtn").focus();
+      return;
+    }
+    const x = e.target.closest(".del");
+    if (x) {
+      const day = D(k);
+      day.extra = day.extra.filter((t) => t.id !== x.dataset.x);
+      delete day.done[x.dataset.x];
+      save2("d" + k);
+      renderAll2();
+      return;
+    }
+    if (e.target.closest("#perBtn")) {
+      const day = D(k);
+      day.period = !day.period;
+      save2("d" + k);
+      renderHero2();
+      renderCal2();
+      renderDay2();
+      $("#perBtn").focus();
+      return;
+    }
+    const m = e.target.closest("[data-m]");
+    if (m) {
+      const day = D(k), v = +m.dataset.m;
+      day.mood = day.mood === v ? 0 : v;
+      save2("d" + k);
+      renderDay2();
+      $('[data-m="'.concat(v, '"]')).focus();
+    }
+  });
+  $("#day").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = e.target.closest(".add"), i = f.querySelector("input"), v = i.value.trim();
+    if (!v) return;
+    const day = D(sel);
+    day.extra.push({ id: "x" + uid(), c: f.dataset.c, t: v });
+    save2("d" + sel);
+    renderHero2();
+    renderCal2();
+    renderDay2();
+    $('#day .add[data-c="'.concat(f.dataset.c, '"] input')).focus();
+  });
+  $("#day").addEventListener("input", (e) => {
+    if (e.target.id === "note") {
+      D(sel).note = e.target.value;
+      save2("d" + sel);
+    }
+  });
+  $("#goal").addEventListener("input", (e) => {
+    S.settings.goal = e.target.value;
+    save2("settings");
+  });
+  $("#todayBtn").addEventListener("click", () => {
+    const t = todayK();
+    sel = t < key(DAYS[0]) ? key(DAYS[0]) : t > key(DAYS[DAYS.length - 1]) ? key(DAYS[DAYS.length - 1]) : t;
+    renderCal2();
+    renderDay2();
+    const c = $('.cell[data-k="'.concat(sel, '"]'));
+    c && c.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+  const TABS = [["daily", "\u0643\u0644 \u064A\u0648\u0645"], ["w6", "\u0627\u0644\u0633\u0628\u062A"], ["w0", "\u0627\u0644\u0623\u062D\u062F"], ["w1", "\u0627\u0644\u0627\u062B\u0646\u064A\u0646"], ["w2", "\u0627\u0644\u062B\u0644\u0627\u062B\u0627\u0621"], ["w3", "\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621"], ["w4", "\u0627\u0644\u062E\u0645\u064A\u0633"], ["w5", "\u0627\u0644\u062C\u0645\u0639\u0629"]];
+  let tab = "daily";
+  $("#editBtn").addEventListener("click", openEd2);
+  $("#closeEd").addEventListener("click", closeEd2);
+  $("#ov").addEventListener("click", (e) => {
+    if (e.target.id === "ov") closeEd2();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && $("#ov").classList.contains("open")) closeEd2();
+  });
+  $("#tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-t]");
+    if (!b) return;
+    tab = b.dataset.t;
+    renderEd2();
+    $('#tabs [data-t="'.concat(tab, '"]')).focus();
+  });
+  $("#ebody").addEventListener("input", (e) => {
+    const i = e.target.closest("input");
+    if (!i) return;
+    const r = S.routine[tab] || (S.routine[tab] = {});
+    const t = (r[i.dataset.c] || []).find((x) => x.id === i.dataset.id);
+    if (t) {
+      t.t = i.value;
+      save2("routine2");
+    }
+  });
+  $("#ebody").addEventListener("click", (e) => {
+    const r = S.routine[tab] || (S.routine[tab] = {});
+    const a = e.target.closest(".addrow");
+    if (a) {
+      const id = "t" + uid();
+      (r[a.dataset.c] || (r[a.dataset.c] = [])).push({ id, t: "" });
+      save2("routine2");
+      renderEd2();
+      $('#ebody input[data-id="'.concat(id, '"]')).focus();
+      return;
+    }
+    const d = e.target.closest(".del");
+    if (d) {
+      r[d.dataset.c] = (r[d.dataset.c] || []).filter((x) => x.id !== d.dataset.id);
+      save2("routine2");
+      renderEd2();
+    }
+  });
+  $("#startIn").addEventListener("change", (e) => {
+    const v = e.target.value;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(v)) {
+      S.settings.start = v;
+      save2("settings");
+      DAYS = range2();
+    }
+  });
+  let armed = false;
+  $("#resetBtn").addEventListener("click", (e) => {
+    const b = e.currentTarget;
+    if (!armed) {
+      armed = true;
+      b.textContent = "\u0645\u062A\u0623\u0643\u062F\u0629\u061F \u0627\u0636\u063A\u0637\u064A \u0645\u0631\u0629 \u062B\u0627\u0646\u064A\u0629 \u0644\u0644\u0645\u0633\u062D";
+      setTimeout(() => {
+        armed = false;
+        b.textContent = "\u0645\u0633\u062D \u0643\u0644 \u0627\u0644\u0635\u062D\u0651\u0627\u062A \u0648\u0627\u0644\u0645\u0644\u0627\u062D\u0638\u0627\u062A";
+      }, 4e3);
+      return;
+    }
+    armed = false;
+    b.textContent = "\u0645\u0633\u062D \u0643\u0644 \u0627\u0644\u0635\u062D\u0651\u0627\u062A \u0648\u0627\u0644\u0645\u0644\u0627\u062D\u0638\u0627\u062A";
+    for (const k in S.days) {
+      S.days[k] = { done: {}, extra: [], note: "", mood: 0, period: false };
+      save2("d" + k);
+    }
+    toast2("\u062A\u0645 \u0627\u0644\u0645\u0633\u062D\u060C \u0628\u062F\u0627\u064A\u0629 \u062C\u062F\u064A\u062F\u0629");
+  });
+  const LZ = '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4 4M20.5 20.5l4 4M24.5 7.5l-4 4M11.5 20.5l-4 4"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>';
+  const okD = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+  const clampN = (v, lo, hi, df) => {
+    v = parseInt(v, 10);
+    return isNaN(v) ? df : Math.max(lo, Math.min(hi, v));
+  };
+  let lzType = "laser";
+  $("#lzf").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ty]");
+    if (b) {
+      lzType = b.dataset.ty;
+      renderLaser2();
+      return;
+    }
+    const p = e.target.closest("[data-ev]");
+    if (p) {
+      S.laser.every = +p.dataset.ev;
+      $("#lzrep").checked = true;
+      save2("laser");
+      renderLaser2();
+    }
+  });
+  $("#lzf").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = $("#lzd").value;
+    if (!okD(d)) {
+      $("#lzd").focus();
+      return;
+    }
+    const area = $("#lza").value.trim().slice(0, 40), L = S.laser;
+    L.events = L.events || [];
+    L.events.push({ id: uid(), type: lzType, date: d, area });
+    let first = d, msg = lzType === "laser" ? "\u0627\u0646\u062D\u062C\u0632\u062A \u062C\u0644\u0633\u0629 \u0627\u0644\u0644\u064A\u0632\u0631" : "\u0627\u0646\u0636\u0627\u0641\u062A \u0627\u0644\u062D\u0644\u0627\u0648\u0629";
+    if (lzType === "sugar" && $("#lzauto").checked) {
+      const g = clampN(L.gap, 1, 90, 7);
+      first = key(addD(parse(d), g));
+      L.events.push({ id: uid(), type: "laser", date: first, area });
+      msg = "\u0627\u0646\u0636\u0627\u0641\u062A \u0627\u0644\u062D\u0644\u0627\u0648\u0629\u060C \u0648\u0627\u0644\u0644\u064A\u0632\u0631 \u0628\u0639\u062F\u0647\u0627 \u0628\u0640" + g + " \u0623\u064A\u0627\u0645";
+    }
+    if ($("#lzrep").checked && (lzType === "laser" || $("#lzauto").checked)) {
+      const ev = clampN(L.every, 3, 90, 14), end = key(DAYS[DAYS.length - 1]);
+      let n = 0;
+      for (let x = addD(parse(first), ev); key(x) <= end; x = addD(x, ev)) {
+        L.events.push({ id: uid(), type: "laser", date: key(x), area });
+        n++;
+      }
+      if (n) msg += " + " + n + " \u062C\u0644\u0633\u0627\u062A \u062C\u0627\u064A\u0629";
+    }
+    save2("laser");
+    $("#lza").value = "";
+    renderAll2();
+    toast2(msg);
+  });
+  $("#lzgap").addEventListener("change", (e) => {
+    S.laser.gap = clampN(e.target.value, 1, 90, 7);
+    save2("laser");
+    renderLaser2();
+  });
+  $("#lzev").addEventListener("change", (e) => {
+    S.laser.every = clampN(e.target.value, 3, 90, 14);
+    save2("laser");
+    renderLaser2();
+  });
+  $("#lzoil").addEventListener("change", (e) => {
+    S.laser.oilDays = clampN(e.target.value, 0, 90, 7);
+    save2("laser");
+    renderAll2();
+  });
+  $("#lzpause").addEventListener("change", (e) => {
+    S.laser.pauseDays = clampN(e.target.value, 0, 14, 3);
+    save2("laser");
+    renderAll2();
+  });
+  $("#lzostart").addEventListener("change", (e) => {
+    S.laser.oilStart = e.target.value;
+    save2("laser");
+    renderAll2();
+  });
+  $("#lzos").addEventListener("change", (e) => {
+    S.laser.oilSugar = e.target.checked;
+    save2("laser");
+    renderAll2();
+  });
+  $("#lzsteps").addEventListener("input", (e) => {
+    const i = e.target.closest("[data-s]");
+    if (!i) return;
+    const st = (S.laser.steps || []).find((x) => x.id === i.dataset.s);
+    if (st) {
+      st.t = i.value;
+      save2("laser");
+      renderDay2();
+    }
+  });
+  $("#lzsteps").addEventListener("click", (e) => {
+    const L = S.laser;
+    const a = e.target.closest("[data-as]");
+    if (a) {
+      const id = uid(), ph = a.dataset.as;
+      let at = -1;
+      L.steps.forEach((x, i) => {
+        if (x.ph === ph) at = i;
+      });
+      L.steps.splice(at + 1, 0, { id, off: ph === "\u0642\u0628\u0644\u0647\u0627 \u0628\u064A\u0648\u0645" ? -1 : 0, ph, t: "" });
+      save2("laser");
+      renderSteps2();
+      $('#lzsteps [data-s="'.concat(id, '"]')).focus();
+      return;
+    }
+    const d = e.target.closest("[data-ds]");
+    if (d) {
+      L.steps = L.steps.filter((x) => x.id !== d.dataset.ds);
+      save2("laser");
+      renderSteps2();
+      renderAll2();
+    }
+  });
+  $("#lztl").addEventListener("click", (e) => {
+    const g = e.target.closest(".go");
+    if (g) {
+      const k = g.dataset.k;
+      if (k < key(DAYS[0]) || k > key(DAYS[DAYS.length - 1])) {
+        toast2("\u0647\u0627\u0644\u064A\u0648\u0645 \u0628\u0631\u0627 \u0641\u062A\u0631\u0629 \u0627\u0644\u062A\u062D\u062F\u064A");
+        return;
+      }
+      sel = k;
+      renderCal2();
+      renderDay2();
+      syncLzDate2();
+      $("#day").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    const x = e.target.closest(".del");
+    if (x) {
+      S.laser.events = S.laser.events.filter((v) => v.id !== x.dataset.e);
+      save2("laser");
+      renderAll2();
+      toast2("\u0627\u0646\u062D\u0630\u0641\u062A \u0645\u0646 \u0627\u0644\u062E\u0637\u0629");
+    }
+  });
+  $("#laserBtn").addEventListener("click", () => $("#laser").scrollIntoView({ behavior: "smooth" }));
+  renderAll2();
+  setSync2("local");
+}
+</script>
+</body>
+</html>
